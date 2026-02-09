@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Cutie 💖</title>
+
+<style>
+body {
+    background: linear-gradient(#ffd1dc, #ffb6c1);
+    font-family: 'Comic Sans MS', cursive;
+    text-align: center;
+    color: #b30059;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    padding: 40px;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+button {
+    background-color: #ff69b4;
+    border: none;
+    color: white;
+    padding: 15px 30px;
+    margin: 10px;
+    font-size: 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+.hidden {
+    display: none;
+}
+
+.letter {
+    background: #fff0f5;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 20px;
+    color: #800040;
+}
+
+img {
+    width: 300px;
+    margin-top: 20px;
+}
+
+.doll {
+    font-size: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<div id="page1">
+    <div class="doll">🎀🧸🎀</div>
+    <h1>Can I ask you something? 💕</h1>
+    <button onclick="goYes()">Yes</button>
+    <button onclick="goNo()">No</button>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="hidden">
+    <h1>Good, cutiepie 💖</h1>
+    <p>Now answer honestly 😌</p>
+    <h2>Would you be my Valentine? 💘</h2>
+
+    <button onclick="finalPage()">A) Yes</button>
+    <button onclick="finalPage()">B) A</button>
+    <button onclick="finalPage()">C) A</button>
+    <button onclick="finalPage()">D) A</button>
+</div>
+
+<!-- FINAL PAGE -->
+<div id="page3" class="hidden">
+    <h1>I LOVE YOU 💞</h1>
+
+    <p>
+        English: I love you ❤️<br>
+        Marathi: मी तुझ्यावर प्रेम करतो/करते 💕<br>
+        Hindi: मैं तुमसे प्यार करता/करती हूँ 💖<br>
+        Malayalam: ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു 💗<br>
+        Mandarin: 我爱你 💘
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d" alt="Lilies Bouquet">
+
+    <br><br>
+    <button onclick="showLetter()">💌 A letter for you</button>
+
+    <div id="letter" class="letter hidden">
+        <p>
+            My love,<br><br>
+
+            From the moment you walked into my life, you made everything softer, brighter,
+            and warmer. You are my comfort, my happiness, my favorite thought at random moments.
+            Every smile of yours feels like home to me.<br><br>
+
+            This little website is just a tiny reflection of how much love I carry for you.
+            I promise to choose you every day, make you laugh when you’re tired,
+            and love you in all the ways you deserve.<br><br>
+
+            Happy Valentine’s, my heart 💖<br>
+            Always yours.
+        </p>
+    </div>
+</div>
+
+</div>
+
+<script>
+function goNo() {
+    alert("How dare you 😤 Go back!");
+}
+
+function goYes() {
+    document.getElementById("page1").classList.add("hidden");
+    document.getElementById("page2").classList.remove("hidden");
+}
+
+function finalPage() {
+    document.getElementById("page2").classList.add("hidden");
+    document.getElementById("page3").classList.remove("hidden");
+}
+
+function showLetter() {
+    document.getElementById("letter").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
